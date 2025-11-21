@@ -1,0 +1,39 @@
+body{
+    background-color: black;
+    color:whitesmoke ;
+}
+.img{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.event{
+    text-align: center;
+}
+#fashion{
+    text-align: center;
+}
+.food{
+    text-align: center;
+}
+.sale{
+    text-align: center;
+}
+.pet{
+    text-align: center;
+}
+footer{
+    text-align: center;
+}
+.upcoming{
+    text-align: center;
+}
+.events{
+    text-align: center;
+}
+nav,a{
+    text-align: right;
+    color:#27F5D3;
+    font-size: medium;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bolder;
+}
